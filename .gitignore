@@ -1,0 +1,40 @@
+# 何以真的Git忽略文件
+
+# 私人信息
+SOUL.md
+memory/
+IDENTITY.md
+USER.md
+BOOTSTRAP.md
+AGENTS.md
+TOOLS.md
+HEARTBEAT.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Mac
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Canvas
+canvas/
